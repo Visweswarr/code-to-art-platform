@@ -1,0 +1,19 @@
+{
+  "name": "code-to-art-platform",
+  "version": "1.0.0",
+  "description": "A full-stack real-time Code-to-Art platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["code-to-art", "real-time", "collaboration", "p5.js", "socket.io"],
+  "author": "Code-to-Art Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
